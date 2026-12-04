@@ -6,7 +6,7 @@
 
 | Version | Supported          |
 |---------|--------------------|
-| 1.0.5   | ✅ Yes (current)   |
+| 1.0.6   | ✅ Yes (current)   |
 | < 1.0.5 | ❌ No              |
 
 Only the latest 1.0.x releases receive security updates. Older versions are not supported.
