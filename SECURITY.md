@@ -52,7 +52,7 @@ Issues that only affect visual results, bone mapping, or require the user to alr
 
 | Versión | Soporte            |
 |---------|--------------------|
-| 1.0.5   | ✅ Sí (actual)     |
+| 1.0.6   | ✅ Sí (actual)     |
 | < 1.0.5 | ❌ No              |
 
 Solo las versiones 1.0.x más recientes reciben actualizaciones de seguridad. Las versiones anteriores no están soportadas.
